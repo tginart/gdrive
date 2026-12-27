@@ -1,0 +1,23 @@
+[build-system]
+requires = ["uv_build>=0.10,<0.13"]
+build-backend = "uv_build"
+
+[project]
+name = "gdrive"
+version = "0.1.0"
+description = "A Unix command-line client for Google Drive"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "google-api-python-client>=2.150,<3",
+    "google-auth>=2.28,<3",
+    "google-auth-oauthlib>=1.2,<2",
+    "httplib2>=0.22,<1",
+    "oauthlib>=3.2,<5",
+    "requests>=2.31,<3",
+]
+
+[project.scripts]
+gdrive = "gdrive.cli:main"
